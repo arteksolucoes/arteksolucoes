@@ -1,4 +1,6 @@
-# Arthur Ramon
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-transparente-branco.png"><img alt="Artek Soluções e Tecnologia" src="assets/logo-transparente-marinho.png" width="280"></picture>
+
+## Arthur Ramon
 
 **CEO · Artek Soluções e Tecnologia**
 
