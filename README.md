@@ -6,6 +6,8 @@
 
 São Leopoldo e região · RS
 
+[![WhatsApp](https://img.shields.io/badge/(51)%2099601--4189-2F6BFF?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5551996014189?text=Ol%C3%A1%2C%20Artek%2C%20tudo%20bem%3F%20Gostaria%20de%20um%20or%C3%A7amento.)
+[![Site](https://img.shields.io/badge/artek.dev.br-2F6BFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://artek.dev.br)
 [![E-mail](https://img.shields.io/badge/artek.sites%40gmail.com-2F6BFF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:artek.sites@gmail.com)
 
 </div>
